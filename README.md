@@ -1,0 +1,1 @@
+# curiculo-Luiza-Souza-2026-verticaliza.
